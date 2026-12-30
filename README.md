@@ -55,3 +55,7 @@ python src/make_tables.py --results results --out results/tables
 - The current CICIoT2023 release shares 39 features with CICIoMT2024; the base paper used 44 from an earlier release.
 - Several shared features (IAT, Number, Variance, flag counts) differ in meaning between the two datasets.
 - The official test files used here contain no TCP/IP DDoS SYN flood file.
+
+## Licence
+
+The code is released under the MIT licence (see `LICENSE`).
