@@ -1,0 +1,61 @@
+exp,protocol,seed,versus,diff,lo,hi
+exp1,official,1,Base RF (IoT + random),0.12914,0.11431,0.14388
+exp1,official,1,"Active labels, RF",0.00252,-0.0029,0.0083
+exp1,official,1,"Random labels, boosted",0.56835,0.54756,0.58849
+exp1,official,2,Base RF (IoT + random),0.1119,0.09794,0.12648
+exp1,official,2,"Active labels, RF",0.02525,0.01744,0.03234
+exp1,official,2,"Random labels, boosted",0.09246,0.07638,0.10767
+exp1,official,3,Base RF (IoT + random),0.12454,0.10372,0.14113
+exp1,official,3,"Active labels, RF",-0.0073,-0.0261,0.00622
+exp1,official,3,"Random labels, boosted",0.03099,0.01358,0.04658
+exp1,official,4,Base RF (IoT + random),0.13595,0.12249,0.14753
+exp1,official,4,"Active labels, RF",0.01744,0.01078,0.02434
+exp1,official,4,"Random labels, boosted",0.07093,0.05828,0.08402
+exp1,official,5,Base RF (IoT + random),0.11668,0.10023,0.13179
+exp1,official,5,"Active labels, RF",0.00055,-0.00412,0.00519
+exp1,official,5,"Random labels, boosted",0.0151,-0.00572,0.03626
+exp1,random,1,Base RF (IoT + random),0.13925,0.13231,0.1462
+exp1,random,1,"Active labels, RF",0.0151,0.01203,0.01852
+exp1,random,1,"Random labels, boosted",0.64208,0.63655,0.64733
+exp1,random,2,Base RF (IoT + random),0.13249,0.12587,0.13853
+exp1,random,2,"Active labels, RF",0.01283,0.00977,0.01602
+exp1,random,2,"Random labels, boosted",0.10117,0.09519,0.10704
+exp1,random,3,Base RF (IoT + random),0.14294,0.13666,0.14939
+exp1,random,3,"Active labels, RF",0.0122,0.00966,0.01493
+exp1,random,3,"Random labels, boosted",0.08598,0.07856,0.09315
+exp1,random,4,Base RF (IoT + random),0.13623,0.13005,0.14209
+exp1,random,4,"Active labels, RF",0.0078,0.00592,0.00983
+exp1,random,4,"Random labels, boosted",0.094,0.08679,0.10139
+exp1,random,5,Base RF (IoT + random),0.14282,0.13554,0.14955
+exp1,random,5,"Active labels, RF",0.00726,0.00542,0.00925
+exp1,random,5,"Random labels, boosted",0.08831,0.07912,0.09692
+exp23,official,1,Base RF (IoT + random),0.08558,0.06657,0.10091
+exp23,official,1,"Active labels, RF",0.00179,-0.01197,0.01264
+exp23,official,1,"Random labels, boosted",0.08818,0.06612,0.10602
+exp23,official,2,Base RF (IoT + random),0.0814,0.06314,0.09832
+exp23,official,2,"Active labels, RF",0.00258,-0.01004,0.01177
+exp23,official,2,"Random labels, boosted",0.06445,0.04688,0.08013
+exp23,official,3,Base RF (IoT + random),0.12534,0.11183,0.13738
+exp23,official,3,"Active labels, RF",0.02479,0.0193,0.03069
+exp23,official,3,"Random labels, boosted",0.12212,0.10725,0.13574
+exp23,official,4,Base RF (IoT + random),0.11326,0.10033,0.12411
+exp23,official,4,"Active labels, RF",0.00893,0.0043,0.01298
+exp23,official,4,"Random labels, boosted",0.36089,0.34753,0.37338
+exp23,official,5,Base RF (IoT + random),0.116,0.10556,0.12556
+exp23,official,5,"Active labels, RF",0.02464,0.01843,0.03039
+exp23,official,5,"Random labels, boosted",0.10895,0.09837,0.11894
+exp23,random,1,Base RF (IoT + random),0.12225,0.11643,0.12792
+exp23,random,1,"Active labels, RF",0.01751,0.01479,0.02022
+exp23,random,1,"Random labels, boosted",0.28754,0.2824,0.2925
+exp23,random,2,Base RF (IoT + random),0.12225,0.11788,0.12658
+exp23,random,2,"Active labels, RF",0.01169,0.00919,0.01441
+exp23,random,2,"Random labels, boosted",0.11497,0.11008,0.11974
+exp23,random,3,Base RF (IoT + random),0.12493,0.11856,0.13114
+exp23,random,3,"Active labels, RF",0.00968,0.00756,0.01191
+exp23,random,3,"Random labels, boosted",0.06878,0.06254,0.07602
+exp23,random,4,Base RF (IoT + random),0.11541,0.10972,0.1216
+exp23,random,4,"Active labels, RF",0.01421,0.0114,0.01698
+exp23,random,4,"Random labels, boosted",0.0766,0.0707,0.0828
+exp23,random,5,Base RF (IoT + random),0.11693,0.11153,0.12242
+exp23,random,5,"Active labels, RF",0.01438,0.01212,0.01701
+exp23,random,5,"Random labels, boosted",0.09384,0.08689,0.10089

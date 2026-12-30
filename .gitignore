@@ -1,0 +1,5 @@
+cache/
+preds/
+__pycache__/
+*.npy
+*.npz
